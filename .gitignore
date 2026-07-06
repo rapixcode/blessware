@@ -1,0 +1,20 @@
+# Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Project data
+source/
+img/*
+!img/.gitkeep
+config.json
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
